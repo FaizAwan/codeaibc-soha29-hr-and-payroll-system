@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - PayrollPK</title>
+  <link rel="stylesheet" href="css/stylex.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">PayrollPK</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Contact Us</h1>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Get in touch</h3>
+        <p>Email: support@payrollpk.example</p>
+        <p>Phone: +92 300 0000000</p>
+        <p>Office hours: Monday to Friday, 9am to 6pm PKT</p>
+      </div>
+      <form class="card form" id="contactForm" novalidate>
+        <div class="field"><label for="cName">Name</label><input id="cName" name="name" required></div>
+        <div class="field"><label for="cEmail">Email</label><input id="cEmail" name="email" type="email" required></div>
+        <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" name="message" rows="5" required></textarea></div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="msg" id="contactMsg"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>&copy; 2025 PayrollPK. All rights reserved.</p></div></footer>
+  <script src="js/db.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

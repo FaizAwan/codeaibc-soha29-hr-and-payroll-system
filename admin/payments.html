@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments - Super Admin</title>
+  <link rel="stylesheet" href="../css/stylex.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a href="index.html" class="brand">PayrollPK Admin</a>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="tenants.html">Tenants</a>
+      <a href="payments.html" class="active">Payments</a>
+      <a href="plans.html">Plans</a>
+      <a href="contacts.html">Contact messages</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </aside>
+  <main class="app-main">
+    <div class="topbar"><h1>Payments</h1><span class="who" id="who"></span></div>
+    <p class="muted">Approve bank transfers here. Approving renews the tenant subscription for 30 days.</p>
+    <div class="panel"><div class="table-wrap"><table>
+      <thead><tr><th>#</th><th>Tenant</th><th>Amount</th><th>Method</th><th>Reference</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="rows"></tbody></table></div></div>
+  </main>
+  <script src="../js/db.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - PayrollPK</title>
+  <link rel="stylesheet" href="css/stylex.css">
+</head>
+<body class="auth-page">
+  <main class="auth-box">
+    <a href="index.html" class="brand">PayrollPK</a>
+    <h1>Create your company workspace</h1>
+    <p class="muted">Plan: Business, PKR 6,000 per month. Your first account is the HR Officer.</p>
+    <form class="form" id="signupForm" novalidate>
+      <div class="field"><label for="company">Company name</label><input id="company" required></div>
+      <div class="field"><label for="name">Your full name</label><input id="name" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+      <div class="field"><label for="password">Password (min 6 characters)</label><input id="password" type="password" minlength="6" required></div>
+      <div class="field">
+        <label for="method">Payment method</label>
+        <select id="method">
+          <option value="JazzCash">JazzCash</option>
+          <option value="EasyPaisa">EasyPaisa</option>
+          <option value="Card">Card</option>
+          <option value="Bank Transfer">Bank transfer (needs super admin approval)</option>
+        </select>
+      </div>
+      <div class="field"><label for="txn">Transaction ID / reference</label><input id="txn" placeholder="e.g. TXN12345"></div>
+      <button class="btn btn-primary btn-block" type="submit">Create workspace and pay PKR 6,000</button>
+      <p class="msg" id="signupMsg"></p>
+    </form>
+    <p class="muted center">Already have an account? <a href="login.html">Login</a></p>
+  </main>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

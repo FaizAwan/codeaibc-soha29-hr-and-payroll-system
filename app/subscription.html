@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription - PayrollPK</title>
+  <link rel="stylesheet" href="../css/stylex.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand">PayrollPK</a>
+    <nav><a href="subscription.html" class="active">Subscription</a><a href="#" onclick="Auth.logout();return false;">Logout</a></nav>
+  </aside>
+  <main class="app-main">
+    <div class="banner" id="banner">Your subscription is unpaid or expired. Renew to use the system.</div>
+    <div class="panel">
+      <h2>Renew subscription</h2>
+      <p class="muted">Business plan: PKR 6,000 per month.</p>
+      <form class="form" id="payForm" style="max-width:420px">
+        <div class="field"><label for="method">Payment method</label>
+          <select id="method">
+            <option>JazzCash</option><option>EasyPaisa</option><option>Card</option><option>Bank Transfer</option>
+          </select></div>
+        <div class="field"><label for="reference">Transaction ID</label><input id="reference"></div>
+        <button class="btn btn-primary" type="submit">Submit payment</button>
+        <p class="msg" id="payMsg"></p>
+      </form>
+    </div>
+    <div class="panel"><h3>Payment history</h3><div class="table-wrap"><table><thead><tr><th>Date</th><th>Amount</th><th>Method</th><th>Reference</th><th>Status</th></tr></thead><tbody id="payRows"></tbody></table></div></div>
+  </main>
+  <script src="../js/db.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/app-common.js"></script>
+  <script src="../js/subscription.js"></script>
+</body>
+</html>

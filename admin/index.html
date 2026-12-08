@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Admin - PayrollPK</title>
+  <link rel="stylesheet" href="../css/stylex.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a href="index.html" class="brand">PayrollPK Admin</a>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="tenants.html">Tenants</a>
+      <a href="payments.html">Payments</a>
+      <a href="plans.html">Plans</a>
+      <a href="contacts.html">Contact messages</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </nav>
+  </aside>
+  <main class="app-main">
+    <div class="topbar"><h1>Super Admin Dashboard</h1><span class="who" id="who"></span></div>
+    <div class="grid-4" id="stats"></div>
+  </main>
+  <script src="../js/db.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
